@@ -32,7 +32,7 @@
     "lucide-react": "1.16.0",
     "motion": "12.40.0",
     "nanoid": "5.1.16",
-    "next": "16.3.3",
+    "next": "16.4.5",
     "radix-ui": "1.4.3",
     "react": "19.2.6",
     "react-dom": "19.2.6",
@@ -41,17 +41,21 @@
     "tailwind-merge": "3.6.0",
     "tailwindcss": "4.3.0",
     "use-stick-to-bottom": "1.1.4",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@types/node": "24.x",
     "@types/react": "19.2.15",
     "@types/react-dom": "19.2.3",
     "@typescript/native-preview": "7.0.0-dev.20260523.1",
-    "microsandbox": "^0.5.7"
+    "microsandbox": "^0.5.7",
+    "typescript": "7.0.2"
   },
   "overrides": {
-    "ai": "7.0.0-beta.178"
+    "ai": "7.0.0-beta.178",
+    "@vercel/cli-config": {
+      "zod": "$zod"
+    }
   },
   "resolutions": {
     "ai": "7.0.0-beta.178"
